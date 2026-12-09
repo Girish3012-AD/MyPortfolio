@@ -1,0 +1,150 @@
+/* Semantic tokens for both light and dark modes */
+
+/* Light mode tokens */
+html[data-theme="light"] {
+  --bg-page: #fafafa;
+  --bg-surface: #ffffff;
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+  --border-subtle: #e5e7eb;
+  --bg-card: #ffffff;
+  --border-card: #e5e7eb;
+}
+
+/* Dark mode tokens */
+.dark {
+  --bg-page: #0a0a0a;
+  --bg-surface: #141414;
+  --text-primary: #f9fafb;
+  --text-secondary: #a1a1aa;
+  --border-subtle: #262626;
+  --bg-card: #151515;
+  --border-card: #262626;
+}
+
+/* Apply page background */
+body {
+  background-color: var(--bg-page);
+  color: var(--text-primary);
+}
+
+/* Apply surface colors to cards and elevated elements */
+.bg-surface {
+  background-color: var(--bg-surface);
+}
+
+.border-subtle {
+  border-color: var(--border-subtle);
+}
+
+/* Apply text colors */
+.text-primary {
+  color: var(--text-primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+/* Navbar glass effect */
+.navbar-light {
+  background-color: rgba(255, 255, 255, 0.8) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+.navbar-dark {
+  background-color: rgba(10, 10, 10, 0.8) !important;
+  backdrop-filter: blur(20px) !important;
+  -webkit-backdrop-filter: blur(20px) !important;
+  border-bottom: 1px solid var(--border-subtle) !important;
+}
+
+/* CTA button styling */
+.cta-primary {
+  @apply bg-primary text-primary hover:bg-primary/90 transition-colors;
+}
+.cta-primary-dark {
+  @apply dark:bg-neutral-900 dark:text-white;
+}
+.cta-secondary {
+  @apply bg-neutral-100 text-neutral-900 border border-neutral-200 hover:bg-neutral-200 transition-colors;
+}
+.cta-secondary-dark {
+  @apply dark:bg-neutral-900 dark:text-white dark:border-neutral-800;
+}
+
+/* Portrait card */
+.portrait-card {
+  @apply bg-white border border-neutral-200 shadow-sm;
+}
+.portrait-card-dark {
+  @apply dark:bg-neutral-950 dark:border-neutral-800;
+}
+
+/* Hero section hero text visibility */
+.hero-text {
+  @apply text-primary;
+}
+.hero-text-dark {
+  @apply dark:text-primary;
+}
+
+/* Section backgrounds */
+.section-light {
+  @apply bg-white;
+}
+.section-dark {
+  @apply dark:bg-neutral-950;
+}
+
+/* Bento grid borders */
+.bento-border {
+  @apply border border-subtle;
+}
+.bento-border-dark {
+  @apply dark:border-subtle;
+}
+
+/* Original light theme colors (preserved) */
+html[data-theme="light"] {
+  --bg: #F8F9FA;
+  --card: #FFFFFF;
+  --border: #E2E8F0;
+  --fg: #1E293B;
+  --muted: #64748B;
+  --cta: #1E293B;
+  --ctafg: #F8F9FA;
+}
+
+/* Ensure text readability in light mode */
+html[data-theme="light"] .muted,
+html[data-theme="light"] .text-muted {
+  color: var(--muted) !important;
+}
+
+html[data-theme="light"] .fg,
+html[data-theme="light"] .text-fg {
+  color: var(--fg) !important;
+}
+
+/* Ensure card and background colors in light mode */
+html[data-theme="light"] .bg-card,
+html[data-theme="light"] .bg-bg {
+  background-color: var(--card) !important;
+}
+
+html[data-theme="light"] .border-border,
+html[data-theme="light"] .border-boder {
+  border-color: var(--border) !important;
+}
+
+/* CTA button in light mode */
+html[data-theme="light"] .bg-cta {
+  background-color: var(--cta) !important;
+}
+
+html[data-theme="light"] .text-ctafg {
+  color: var(--ctafg) !important;
+}

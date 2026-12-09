@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root,
+[data-theme="dark"] {
+  --bg: #0a0a0a;
+  --card: #161616;
+  --line: #262626;
+  --fg: #f5f5f5;
+  --muted: #a1a1aa;
+  --cta-bg: #ffffff;
+  --cta-fg: #0a0a0a;
+  color-scheme: dark;
+}
+[data-theme="light"] {
+  --bg: #fafaf9;
+  --card: #ffffff;
+  --line: #e4e4e7;
+  --fg: #0a0a0a;
+  --muted: #52525b;
+  --cta-bg: #0a0a0a;
+  --cta-fg: #ffffff;
+  color-scheme: light;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--bg); color: var(--fg); font-family: var(--font-sans), system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+:focus-visible { outline: 2px solid var(--fg); outline-offset: 3px; border-radius: 6px; }
+::selection { background: var(--fg); color: var(--bg); }
+
+@keyframes portrait-drift {
+  0%, 100% { transform: scale(1.04) translate3d(0, 0, 0); }
+  50% { transform: scale(1.09) translate3d(-1%, 0.6%, 0); }
+}
+
+.portrait-motion { animation: portrait-drift 12s ease-in-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  .portrait-motion { animation: none; }
+}

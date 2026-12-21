@@ -88,12 +88,7 @@ export const PROFILE_LINKS: ProfileLink[] = [
     url: "https://github.com/Girish3012-AD",
     handle: "Girish3012-AD",
   },
-  {
-    id: "leetcode",
-    label: "LeetCode",
-    url: "https://leetcode.com/u/GIRISHMAHAJAN/",
-    handle: "u/GIRISHMAHAJAN",
-  },
+
   {
     id: "devpost",
     label: "Devpost",
